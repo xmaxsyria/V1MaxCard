@@ -1,0 +1,37 @@
+PASS opening capital $150
+PASS charge profit exact cents
+PASS negative charge profit
+PASS salary example $100/$96/$4/$2 = $2
+PASS salary sham dollar commission is fixed not percent
+PASS salary data must reconcile with provider
+PASS Syriatel SYP exchange spread
+PASS Sham Cash SYP exchange spread
+PASS Sham Cash USD commission with USDT premium
+PASS USDT percent
+PASS custom currency exchange
+PASS custom currency percent
+PASS deposit negative profit
+PASS expense is negative in profit and capital
+PASS receivable creation does not affect capital
+PASS receivable $5 paid $4 leaves $1 and adds $4 capital not profit
+PASS receivable waived $1 closes with no capital impact
+PASS payable $60 deducted on creation and not twice on $40 repayment
+PASS repayment cannot exceed debt
+PASS entry correction documents before and after and fixes financial totals
+PASS void entry retains history without financial effect
+PASS dates ranges respect exact month
+PASS capital injection not profit
+PASS capital withdrawal not profit
+PASS cycle close archives and locks old dates
+PASS repayment of old debt allowed in new cycle as current-dated event
+PASS archived deposit cannot be directly modified
+PASS monthly ranking reports true month totals
+PASS backup validates and accepts parsed JSON
+PASS import rejects duplicate event IDs
+PASS rejects impossible dates
+
+31 accounting regression checks passed
+PASS: entrypoint, local assets, no duplicate DOM IDs, JavaScript compilation, PWA manifest
+
+UI smoke tests: dashboard, site dropdown, charge entry, deposits FX, deposit revision, salary entry/revision, expenses, debt payoff, cycle archive, export, mobile layout checked with headless Chromium.
+Testing limitation: use in browser with localStorage mocked, manual full-device field test remains necessary before production.
